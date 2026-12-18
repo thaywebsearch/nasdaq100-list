@@ -1,101 +1,101 @@
 rank,ticker,company,sector,weight,market_cap_usd
-1,NVDA,NVIDIA Corporation,Technology,13.31,3.22T
-2,AAPL,Apple Inc.,Technology,11.57,4.75T
-3,MSFT,Microsoft Corporation,Technology,8.55,3.23T
-4,AMZN,Amazon.com Inc.,Consumer Discretionary,7.07,2.78T
-5,GOOGL,Alphabet Inc. Class A,Communication Services,5.75,3.39T
-6,GOOG,Alphabet Inc. Class C,Communication Services,5.33,3.34T
-7,AVGO,Broadcom Inc.,Technology,4.6,1.82T
+1,NVDA,NVIDIA Corporation,Technology,13.31,3.26T
+2,AAPL,Apple Inc.,Technology,11.57,4.76T
+3,MSFT,Microsoft Corporation,Technology,8.55,3.31T
+4,AMZN,Amazon.com Inc.,Consumer Discretionary,7.07,2.81T
+5,GOOGL,Alphabet Inc. Class A,Communication Services,5.75,3.41T
+6,GOOG,Alphabet Inc. Class C,Communication Services,5.33,3.36T
+7,AVGO,Broadcom Inc.,Technology,4.6,1.86T
 8,META,Meta Platforms Inc. Class A,Communication Services,4.58,1.82T
-9,TSLA,Tesla Inc.,Consumer Discretionary,4.44,1.50T
-10,WMT,Walmart Inc.,Consumer Staples,3.06,940.4B
-11,ASML,ASML Holding N.V.,Technology,1.65,536.6B
-12,COST,Costco Wholesale Corporation,Consumer Staples,1.37,449.3B
-13,MU,Micron Technology Inc.,Technology,1.3,934.4B
-14,NFLX,Netflix Inc.,Communication Services,1.25,244.7B
-15,PLTR,Palantir Technologies Inc. Class A,Technology,1.09,457.7B
-16,AMD,Advanced Micro Devices Inc.,Technology,1.07,805.4B
-17,CSCO,Cisco Systems Inc.,Technology,0.97,483.7B
-18,AMAT,Applied Materials Inc.,Technology,0.88,251.9B
-19,LRCX,Lam Research Corporation,Technology,0.86,245.2B
-20,INTC,Intel Corporation,Technology,0.76,304.7B
-21,LIN,Linde plc,Materials,0.71,225.3B
-22,TMUS,T-Mobile US Inc.,Communication Services,0.69,163.8B
-23,PEP,PepsiCo Inc.,Consumer Staples,0.65,185.6B
-24,KLAC,KLA Corporation,Technology,0.62,193.0B
-25,AMGN,Amgen Inc.,Health Care,0.59,253.0B
-26,TXN,Texas Instruments Incorporated,Technology,0.56,259.2B
-27,GILD,Gilead Sciences Inc.,Health Care,0.54,190.8B
-28,ISRG,Intuitive Surgical Inc.,Health Care,0.51,139.7B
-29,ARM,Arm Holdings plc ADR,Technology,0.5,203.8B
-30,ADI,Analog Devices Inc.,Technology,0.49,170.7B
-31,SHOP,Shopify Inc. Class A,Consumer Discretionary,0.48,210.3B
-32,PDD,PDD Holdings Inc. ADR,Consumer Discretionary,0.45,123.2B
-33,HON,Honeywell International Inc.,Industrials,0.45,68.9B
-34,QCOM,QUALCOMM Incorporated,Technology,0.43,176.7B
-35,BKNG,Booking Holdings Inc.,Consumer Discretionary,0.42,109.0B
-36,APP,AppLovin Corporation Class A,Technology,0.41,146.3B
-37,PANW,Palo Alto Networks Inc.,Technology,0.4,375.5B
-38,INTU,Intuit Inc.,Technology,0.36,71.3B
-39,VRTX,Vertex Pharmaceuticals Incorporated,Health Care,0.36,131.6B
-40,SBUX,Starbucks Corporation,Consumer Discretionary,0.32,116.4B
-41,WDC,Western Digital Corporation,Technology,0.32,139.5B
-42,CEG,Constellation Energy Corporation,Utilities,0.31,90.9B
-43,CMCSA,Comcast Corporation Class A,Communication Services,0.31,89.0B
-44,CRWD,CrowdStrike Holdings Inc. Class A,Technology,0.31,246.5B
-45,ADBE,Adobe Inc.,Technology,0.3,78.0B
-46,STX,Seagate Technology Holdings plc,Technology,0.3,141.9B
-47,MRVL,Marvell Technology Inc.,Technology,0.29,152.4B
+9,TSLA,Tesla Inc.,Consumer Discretionary,4.44,1.54T
+10,WMT,Walmart Inc.,Consumer Staples,3.06,956.6B
+11,ASML,ASML Holding N.V.,Technology,1.65,540.6B
+12,COST,Costco Wholesale Corporation,Consumer Staples,1.37,453.8B
+13,MU,Micron Technology Inc.,Technology,1.3,893.1B
+14,NFLX,Netflix Inc.,Communication Services,1.25,250.1B
+15,PLTR,Palantir Technologies Inc. Class A,Technology,1.09,486.8B
+16,AMD,Advanced Micro Devices Inc.,Technology,1.07,828.4B
+17,CSCO,Cisco Systems Inc.,Technology,0.97,511.3B
+18,AMAT,Applied Materials Inc.,Technology,0.88,251.8B
+19,LRCX,Lam Research Corporation,Technology,0.86,244.5B
+20,INTC,Intel Corporation,Technology,0.76,304.8B
+21,LIN,Linde plc,Materials,0.71,226.4B
+22,TMUS,T-Mobile US Inc.,Communication Services,0.69,171.4B
+23,PEP,PepsiCo Inc.,Consumer Staples,0.65,188.2B
+24,KLAC,KLA Corporation,Technology,0.62,195.9B
+25,AMGN,Amgen Inc.,Health Care,0.59,252.5B
+26,TXN,Texas Instruments Incorporated,Technology,0.56,263.9B
+27,GILD,Gilead Sciences Inc.,Health Care,0.54,190.2B
+28,ISRG,Intuitive Surgical Inc.,Health Care,0.51,142.9B
+29,ARM,Arm Holdings plc ADR,Technology,0.5,202.4B
+30,ADI,Analog Devices Inc.,Technology,0.49,174.1B
+31,SHOP,Shopify Inc. Class A,Consumer Discretionary,0.48,219.4B
+32,PDD,PDD Holdings Inc. ADR,Consumer Discretionary,0.45,122.7B
+33,HON,Honeywell International Inc.,Industrials,0.45,70.8B
+34,QCOM,QUALCOMM Incorporated,Technology,0.43,178.2B
+35,BKNG,Booking Holdings Inc.,Consumer Discretionary,0.42,111.6B
+36,APP,AppLovin Corporation Class A,Technology,0.41,156.8B
+37,PANW,Palo Alto Networks Inc.,Technology,0.4,404.1B
+38,INTU,Intuit Inc.,Technology,0.36,73.6B
+39,VRTX,Vertex Pharmaceuticals Incorporated,Health Care,0.36,132.3B
+40,SBUX,Starbucks Corporation,Consumer Discretionary,0.32,118.5B
+41,WDC,Western Digital Corporation,Technology,0.32,139.1B
+42,CEG,Constellation Energy Corporation,Utilities,0.31,94.8B
+43,CMCSA,Comcast Corporation Class A,Communication Services,0.31,92.2B
+44,CRWD,CrowdStrike Holdings Inc. Class A,Technology,0.31,263.9B
+45,ADBE,Adobe Inc.,Technology,0.3,79.2B
+46,STX,Seagate Technology Holdings plc,Technology,0.3,143.2B
+47,MRVL,Marvell Technology Inc.,Technology,0.29,158.5B
 48,MAR,Marriott International Inc. Class A,Consumer Discretionary,0.27,102.5B
-49,MELI,MercadoLibre Inc.,Consumer Discretionary,0.27,72.1B
-50,REGN,Regeneron Pharmaceuticals Inc.,Health Care,0.25,106.3B
-51,ADP,Automatic Data Processing Inc.,Technology,0.25,120.3B
-52,CDNS,Cadence Design Systems Inc.,Technology,0.24,87.4B
-53,ORLY,O'Reilly Automotive Inc.,Consumer Discretionary,0.24,69.3B
-54,CSX,CSX Corporation,Industrials,0.24,86.6B
-55,SNPS,Synopsys Inc.,Technology,0.24,89.0B
-56,ABNB,Airbnb Inc. Class A,Consumer Discretionary,0.24,108.9B
-57,MDLZ,Mondelez International Inc. Class A,Consumer Staples,0.23,79.1B
-58,MNST,Monster Beverage Corporation,Consumer Staples,0.22,85.8B
-59,ROST,Ross Stores Inc.,Consumer Discretionary,0.22,62.7B
-60,AEP,American Electric Power Company Inc.,Utilities,0.22,66.9B
+49,MELI,MercadoLibre Inc.,Consumer Discretionary,0.27,73.3B
+50,REGN,Regeneron Pharmaceuticals Inc.,Health Care,0.25,105.1B
+51,ADP,Automatic Data Processing Inc.,Technology,0.25,122.4B
+52,CDNS,Cadence Design Systems Inc.,Technology,0.24,90.1B
+53,ORLY,O'Reilly Automotive Inc.,Consumer Discretionary,0.24,69.7B
+54,CSX,CSX Corporation,Industrials,0.24,87.7B
+55,SNPS,Synopsys Inc.,Technology,0.24,91.9B
+56,ABNB,Airbnb Inc. Class A,Consumer Discretionary,0.24,109.9B
+57,MDLZ,Mondelez International Inc. Class A,Consumer Staples,0.23,79.4B
+58,MNST,Monster Beverage Corporation,Consumer Staples,0.22,86.2B
+59,ROST,Ross Stores Inc.,Consumer Discretionary,0.22,63.1B
+60,AEP,American Electric Power Company Inc.,Utilities,0.22,67.2B
 61,WBD,Warner Bros. Discovery Inc. Series A,Communication Services,0.22,77.6B
-62,CTAS,Cintas Corporation,Industrials,0.21,86.6B
-63,DASH,DoorDash Inc. Class A,Consumer Discretionary,0.2,72.4B
-64,PCAR,PACCAR Inc.,Industrials,0.19,54.4B
-65,FTNT,Fortinet Inc.,Technology,0.19,129.3B
-66,BKR,Baker Hughes Company Class A,Energy,0.18,45.5B
-67,MPWR,Monolithic Power Systems Inc.,Technology,0.17,72.0B
-68,FANG,Diamondback Energy Inc.,Energy,0.17,46.2B
-69,FAST,Fastenal Company,Industrials,0.17,59.5B
+62,CTAS,Cintas Corporation,Industrials,0.21,88.7B
+63,DASH,DoorDash Inc. Class A,Consumer Discretionary,0.2,75.7B
+64,PCAR,PACCAR Inc.,Industrials,0.19,53.8B
+65,FTNT,Fortinet Inc.,Technology,0.19,139.3B
+66,BKR,Baker Hughes Company Class A,Energy,0.18,46.3B
+67,MPWR,Monolithic Power Systems Inc.,Technology,0.17,74.5B
+68,FANG,Diamondback Energy Inc.,Energy,0.17,46.9B
+69,FAST,Fastenal Company,Industrials,0.17,59.8B
 70,EA,Electronic Arts Inc.,Communication Services,0.16,52.9B
-71,ADSK,Autodesk Inc.,Technology,0.16,44.8B
-72,NXPI,NXP Semiconductors N.V.,Technology,0.15,66.8B
-73,EXC,Exelon Corporation,Utilities,0.15,44.4B
-74,XEL,Xcel Energy Inc.,Utilities,0.15,49.6B
-75,FER,Ferrovial SE,Utilities,0.15,43.1B
-76,IDXX,IDEXX Laboratories Inc.,Health Care,0.14,54.4B
+71,ADSK,Autodesk Inc.,Technology,0.16,46.3B
+72,NXPI,NXP Semiconductors N.V.,Technology,0.15,68.6B
+73,EXC,Exelon Corporation,Utilities,0.15,44.5B
+74,XEL,Xcel Energy Inc.,Utilities,0.15,50.1B
+75,FER,Ferrovial SE,Utilities,0.15,43.0B
+76,IDXX,IDEXX Laboratories Inc.,Health Care,0.14,55.8B
 77,ALNY,Alnylam Pharmaceuticals Inc.,Health Care,0.14,23.0B
-78,MSTR,Strategy Inc.,Technology,0.13,25.3B
-79,DDOG,Datadog Inc. Class A,Technology,0.13,69.4B
-80,ODFL,Old Dominion Freight Line Inc.,Industrials,0.13,33.6B
-81,PYPL,PayPal Holdings Inc.,Technology,0.13,44.9B
-82,CCEP,Coca-Cola Europacific Partners plc,Consumer Staples,0.13,51.3B
-83,TRI,Thomson Reuters Corporation,Technology,0.12,42.5B
-84,TTWO,Take-Two Interactive Software Inc.,Communication Services,0.11,37.9B
-85,ROP,Roper Technologies Inc.,Industrials,0.11,43.9B
-86,MCHP,Microchip Technology Incorporated,Technology,0.11,33.6B
+78,MSTR,Strategy Inc.,Technology,0.13,25.0B
+79,DDOG,Datadog Inc. Class A,Technology,0.13,74.8B
+80,ODFL,Old Dominion Freight Line Inc.,Industrials,0.13,34.9B
+81,PYPL,PayPal Holdings Inc.,Technology,0.13,45.4B
+82,CCEP,Coca-Cola Europacific Partners plc,Consumer Staples,0.13,51.0B
+83,TRI,Thomson Reuters Corporation,Technology,0.12,43.8B
+84,TTWO,Take-Two Interactive Software Inc.,Communication Services,0.11,38.9B
+85,ROP,Roper Technologies Inc.,Industrials,0.11,44.7B
+86,MCHP,Microchip Technology Incorporated,Technology,0.11,34.5B
 87,INSM,Insmed Incorporated,Health Care,0.11,37.4B
-88,KDP,Keurig Dr Pepper Inc.,Consumer Staples,0.11,46.3B
-89,AXON,Axon Enterprise Inc.,Industrials,0.11,32.4B
-90,WDAY,Workday Inc. Class A,Technology,0.1,37.1B
-91,PAYX,Paychex Inc.,Technology,0.1,38.2B
-92,GEHC,GE HealthCare Technologies Inc.,Health Care,0.1,34.7B
-93,CPRT,Copart Inc.,Industrials,0.1,28.6B
-94,CTSH,Cognizant Technology Solutions Corporation Class A,Technology,0.09,25.6B
-95,CHTR,Charter Communications Inc. Class A,Communication Services,0.08,30.4B
-96,KHC,Kraft Heinz Company,Consumer Staples,0.08,27.3B
-97,VRSK,Verisk Analytics Inc.,Technology,0.08,26.3B
-98,DXCM,DexCom Inc.,Health Care,0.08,29.0B
-99,ZS,Zscaler Inc. Class A,Technology,0.07,43.8B
-100,TEAM,Atlassian Corporation Class A,Technology,0.06,31.0B
+88,KDP,Keurig Dr Pepper Inc.,Consumer Staples,0.11,47.1B
+89,AXON,Axon Enterprise Inc.,Industrials,0.11,35.5B
+90,WDAY,Workday Inc. Class A,Technology,0.1,39.3B
+91,PAYX,Paychex Inc.,Technology,0.1,39.0B
+92,GEHC,GE HealthCare Technologies Inc.,Health Care,0.1,35.2B
+93,CPRT,Copart Inc.,Industrials,0.1,28.7B
+94,CTSH,Cognizant Technology Solutions Corporation Class A,Technology,0.09,26.3B
+95,CHTR,Charter Communications Inc. Class A,Communication Services,0.08,31.9B
+96,KHC,Kraft Heinz Company,Consumer Staples,0.08,28.0B
+97,VRSK,Verisk Analytics Inc.,Technology,0.08,26.8B
+98,DXCM,DexCom Inc.,Health Care,0.08,29.8B
+99,ZS,Zscaler Inc. Class A,Technology,0.07,46.9B
+100,TEAM,Atlassian Corporation Class A,Technology,0.06,33.3B
